@@ -1,0 +1,15 @@
+streamlit>=1.40,<2
+pandas>=2.2,<4
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+xgboost>=2.1,<4
+optuna>=4,<5
+joblib>=1.4,<2
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+lxml>=5,<7
+curl_cffi>=0.7,<1
+python-dateutil>=2.9,<3
+cryptography>=43,<50
+openpyxl>=3.1,<4
+pillow>=10,<13

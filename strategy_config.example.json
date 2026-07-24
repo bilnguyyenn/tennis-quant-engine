@@ -1,0 +1,22 @@
+{
+  "min_confidence": 59.59,
+  "min_edge": 0.0051,
+  "max_edge": 0.1789,
+  "min_market_prob": 0.3974,
+  "max_market_prob": 0.944,
+  "kelly_multiplier": 0.25,
+  "kelly_cap": 0.05,
+  "fee_rate": 0.07,
+  "slippage_cents": 1,
+  "use_market_blend": true,
+  "entry_mode": "maker",
+  "min_sharp_divergence_cents": 0,
+  "allow_itf": false,
+  "odds_api_key": null,
+  "provenance": {
+    "source": "example — run optimize_strategy.py to fit thresholds to your retrained models",
+    "optimized_at": null,
+    "opt_window": null,
+    "val_yield": null
+  }
+}

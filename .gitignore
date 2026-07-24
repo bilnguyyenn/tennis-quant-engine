@@ -1,0 +1,67 @@
+# ── Secrets & personal state (never commit) ──
+# strategy_config.json holds your Odds API key — copy strategy_config.example.json to start
+strategy_config.json
+.env
+.env.*
+!.env.example
+# Kalshi API credentials (read-only key for bankroll/fill sync)
+kalshi_credentials.json
+kalshi_private_key.txt
+# Polymarket US API credentials (Ed25519 key id + secret)
+polymarket_us_credentials.json
+# generic private-key/container formats
+*.pem
+*.key
+*.p12
+*.pfx
+# personal betting record
+bets_ledger.csv
+bets_ledger*.csv
+divergence_log*.csv
+passed_picks.json
+user_settings.json
+kalshi_statuses.json
+notified_matches.json
+*.backup-*.csv
+*.log
+logs/
+com.tennis.*.plist
+
+# ── Large / regenerable data (see README: Setup from scratch) ──
+data/
+data_full/
+tml-data/
+historical_data.csv
+itf_historical_data.csv
+itf_elo_ratings.csv
+*.pkl
+models/
+models_backup*/
+*.html
+live_elo_ratings.csv
+player_elo_ratings.csv
+ta_elo_ratings.csv
+global_rankings.csv
+advanced_player_stats.csv
+advanced_player_stats_comprehensive.csv
+dynamic_surfaces.csv
+tournament_surfaces.csv
+unknown_player_ranks.csv
+unknown_tournaments.csv
+feature_importances.csv
+
+# ── Caches & system noise ──
+.scrape_cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+catboost_info/
+.DS_Store
+
+# Local AI/workspace instructions imported by the desktop environment
+/AGENTS.md
